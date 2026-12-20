@@ -23,7 +23,7 @@ SERVICE_LINE_VALUES = {
 
 # Max quantity per line item for each category (keyed by filename stem)
 CATEGORY_MAX_QTY = {
-    "保健品": 8,
+    "保健品": 10,
     "零食": 15,
     "奶粉": 3,
 }
