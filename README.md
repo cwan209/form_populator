@@ -92,7 +92,7 @@ Category is determined by the xlsx filename stem:
 | Category | Max qty per order | Service line |
 |---|---|---|
 | `零食` | 15 | `SERVICE_LINE` from `.env` |
-| `保健品` | 8 | `SERVICE_LINE` from `.env` |
+| `保健品` | 10 | `SERVICE_LINE` from `.env` |
 | `奶粉` | 3 | `经济奶粉` |
 | other | unlimited | `SERVICE_LINE` from `.env` |
 
